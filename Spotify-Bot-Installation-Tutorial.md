@@ -1,4 +1,4 @@
-
+<a href="https://discord.gg/rt6ctRN"><img src="https://discordapp.com/api/guilds/304768817526210562/embed.png" alt="Discord server" /></a>
 
 *Also note, that this bot is for **youtube** songs to save their own custom playlist, not the spotify version yet*
 
