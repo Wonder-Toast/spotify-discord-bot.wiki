@@ -1,4 +1,4 @@
-## Spotify Bot Installation Tutorial 
+ Spotify Bot Installation Tutorial 
 
 *Also note, that this bot is for **youtube** songs to save their own custom playlist, not the spotify version yet*
 
