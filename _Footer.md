@@ -1,1 +1,0 @@
-![](https://images-ext-2.discordapp.net/external/eiGgXKks5r1-rKyVyg2p_q3lrCbjtB3sUmQQEe0-z8s/http/i.imgur.com/HbleFyo.png?width=400&height=94)
